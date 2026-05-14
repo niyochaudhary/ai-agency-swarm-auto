@@ -1,0 +1,10 @@
+streamlit
+pandas
+requests
+beautifulsoup4
+duckduckgo-search
+chromadb
+google-generativeai
+groq
+python-dotenv
+protobuf==3.20.3
